@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMILE BAZAR | Har Zaroorat, Ek Hi Jagah!</title>
+<meta name="description" content="SMILE BAZAR — Grocery, Cosmetics, Household, Stationery & More. Itahar, Pappu Store opposite side.">
+<style>
+:root{
+  --navy:#071a43; --blue:#0d3b8e; --yellow:#ffd21c; --red:#e53935;
+  --white:#fff; --muted:#e9eef8; --dark:#111827; --green:#19a95b;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:#f6f8fc}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--yellow);color:#111;text-align:center;padding:8px;font-weight:800}
+header{background:linear-gradient(135deg,#061538,#0d3b8e);color:white;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0003}
+.nav{max-width:1150px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px}
+.brand img{width:52px;height:52px;object-fit:contain;border-radius:50%;background:white}
+.brand span{color:var(--yellow)}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}
+nav a:hover{color:var(--yellow)}
+.hero{background:radial-gradient(circle at 70% 30%,#1e5fca 0,#0b2e6c 40%,#061538 100%);color:#fff;padding:72px 20px}
+.hero-inner{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(42px,7vw,78px);margin:0;line-height:.95}
+.hero h1 span{color:var(--yellow)}
+.hero h2{font-size:24px;margin:20px 0 10px}
+.hero p{font-size:18px;line-height:1.6;color:#dbe7ff;max-width:650px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{padding:13px 20px;border-radius:10px;font-weight:900;display:inline-block}
+.primary{background:var(--yellow);color:#111}
+.secondary{border:2px solid white;color:white}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:28px;backdrop-filter:blur(8px)}
+.hero-card h3{color:var(--yellow);margin-top:0;font-size:24px}
+.hero-card div{padding:9px 0;border-bottom:1px solid #ffffff20}
+section{max-width:1150px;margin:auto;padding:65px 20px}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:36px;margin:0 0 8px;color:var(--navy)}
+.section-title p{color:#64748b}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
+.card{background:white;border-radius:16px;padding:25px 15px;text-align:center;box-shadow:0 8px 25px #12234b12;border:1px solid #e8edf5}
+.icon{font-size:42px}.card h3{margin:10px 0 5px;color:var(--navy)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:white;border-radius:16px;overflow:hidden;box-shadow:0 8px 25px #12234b12}
+.product .pic{height:145px;background:linear-gradient(135deg,#eef5ff,#fff);display:grid;place-items:center;font-size:55px}
+.product .info{padding:16px}.price{font-weight:900;color:#0b7a3e}
+.about{background:var(--navy);color:white;max-width:none}
+.about-inner{max-width:1150px;margin:auto;padding:65px 20px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about h2{color:var(--yellow);font-size:36px}
+.about p{line-height:1.7;color:#dbe7ff}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feature{background:#ffffff12;padding:15px;border-radius:12px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:white;border-radius:18px;padding:28px;box-shadow:0 8px 25px #12234b12}
+.contact-card h3{color:var(--navy);font-size:24px}
+.phone{font-size:25px;font-weight:900;color:var(--green)}
+footer{background:#050f27;color:white;text-align:center;padding:25px 20px}
+footer strong{color:var(--yellow)}
+@media(max-width:850px){
+ .hero-inner,.about-inner,.contact{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .products{grid-template-columns:repeat(2,1fr)}
+ nav{display:none}
+}
+@media(max-width:500px){
+ .grid,.products{grid-template-columns:1fr 1fr}
+ .brand{font-size:19px}.brand img{width:42px;height:42px}
+ .hero{padding:50px 15px}section{padding:48px 15px}
+}
+</style>
+</head>
+<body>
+<div class="topbar">🎉 SMILE BAZAR — Opening Soon | Best Quality • Best Price • Friendly Service</div>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#">
+      <img src="smile-bazar-logo.png" alt="SMILE BAZAR logo" onerror="this.style.display='none'">
+      <div>SM<span>ILE</span> BAZAR</div>
+    </a>
+    <nav>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div style="color:#ffd21c;font-weight:900;letter-spacing:2px">WELCOME TO</div>
+      <h1>SMILE <span>BAZAR</span></h1>
+      <h2>Har Zaroorat, Ek Hi Jagah! 😊</h2>
+      <p>Grocery, Cosmetics, Household, Stationery aur daily-use products — sab ek hi jagah, achhe quality aur best price ke saath.</p>
+      <div class="btns">
+        <a class="btn primary" href="#categories">Shop Categories</a>
+        <a class="btn secondary" href="tel:6296740881">📞 Call Now</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>📍 Visit Our Store</h3>
+      <div><b>Location:</b> ITAHAR</div>
+      <div><b>Landmark:</b> Pappu Store — Opposite Side</div>
+      <div><b>Contact:</b> 6296740881</div>
+      <div><b>Payment:</b> Cash + UPI</div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="section-title">
+    <h2>Shop by Category</h2>
+    <p>Daily needs and more, under one roof.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="icon">🛒</div><h3>Grocery</h3><p>Rice, dal, atta, oil, snacks & more</p></div>
+    <div class="card"><div class="icon">🧴</div><h3>Cosmetics</h3><p>Personal care & beauty essentials</p></div>
+    <div class="card"><div class="icon">🏠</div><h3>Household</h3><p>Cleaning & home-use products</p></div>
+    <div class="card"><div class="icon">✏️</div><h3>Stationery</h3><p>School, office & daily stationery</p></div>
+    <div class="card"><div class="icon">✨</div><h3>& More</h3><p>Useful products for everyday life</p></div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="section-title">
+    <h2>Popular Essentials</h2>
+    <p>Sample products — replace these with your actual shop stock.</p>
+  </div>
+  <div class="products">
+    <div class="product"><div class="pic">🍚</div><div class="info"><h3>Rice & Staples</h3><p>Everyday grocery essentials</p><div class="price">Best Price</div></div></div>
+    <div class="product"><div class="pic">🍪</div><div class="info"><h3>Biscuits & Snacks</h3><p>Popular snacks for every age</p><div class="price">Best Price</div></div></div>
+    <div class="product"><div class="pic">🧼</div><div class="info"><h3>Personal Care</h3><p>Soap, shampoo & more</p><div class="price">Best Price</div></div></div>
+    <div class="product"><div class="pic">🧹</div><div class="info"><h3>Home Care</h3><p>Cleaning & household needs</p><div class="price">Best Price</div></div></div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-inner">
+    <div>
+      <h2>Why SMILE BAZAR?</h2>
+      <p>Hamari koshish hai ki customers ko daily-use products ek convenient location par milen, easy shopping experience ke saath.</p>
+      <p><b>Quality products • Best price • Friendly service</b></p>
+    </div>
+    <div class="features">
+      <div class="feature">✅ Category-wise shopping</div>
+      <div class="feature">✅ Easy product finding</div>
+      <div class="feature">✅ Cash & UPI payment</div>
+      <div class="feature">✅ Barcode billing ready</div>
+      <div class="feature">✅ Clean modern store</div>
+      <div class="feature">✅ Daily-use essentials</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact & Location</h2>
+    <p>Visit us and shop with a smile 😊</p>
+  </div>
+  <div class="contact">
+    <div class="contact-card">
+      <h3>📍 Store Address</h3>
+      <p><b>SMILE BAZAR</b></p>
+      <p>ITAHAR</p>
+      <p>Pappu Store — Opposite Side</p>
+      <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Itahar%2C%20West%20Bengal" target="_blank">Open Location</a>
+    </div>
+    <div class="contact-card">
+      <h3>📞 Get in Touch</h3>
+      <p class="phone">6296740881</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:6296740881">Call</a>
+        <a class="btn" style="background:#25D366;color:white" href="https://wa.me/916296740881" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  😊 <strong>SMILE BAZAR</strong> — Har Zaroorat, Ek Hi Jagah!<br>
+  ITAHAR • Pappu Store Opposite Side • 6296740881
+</footer>
+</body>
+</html>
